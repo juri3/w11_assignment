@@ -18,6 +18,14 @@ wine = load_wine()
 
 ''' 코드 작성 바랍니다 '''
 
+X = pd.DataFrame(wine.data, columns=wine.feature_names)
+y = wine.target  
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y,
+    test_size=0.2,
+    random_state=42
+)
 
 ####### A 작업자 작업 수행 #######
 
